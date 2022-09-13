@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 **Welcome to the SAW wiki!**
 
 # Project overview and quickstart guide
@@ -12,3 +13,6 @@ Workflow for analyzing Stereo-seq transcriptomic data. STOmics Analysis Workflow
 ##  Introduction
 SAW processes the sequencing data of Stereo-seq to generate spatial gene expression matrices, so that the users could take these files as the starting point to perform downstream analysis. SAW includes eight essential pipelines:
 ![wrokflow.png](https://github.com/BGIResearch/SAW/blob/main/SAW_v4.1.0_workflow.jpg)
+=======
+Welcome to the SAW wiki!
+>>>>>>> e5050dd0e8475897f27d29e32732df32478ddcc7
